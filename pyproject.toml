@@ -1,0 +1,24 @@
+
+[project]
+name = "intelligent-system-diagnostic-system"
+version = "0.1.0"
+description = "An evidence-based AI investigation assistant built with LangChain and LangGraph"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "langchain",
+    "langgraph",
+    "langchain-groq",
+    "pydantic",
+    "streamlit",
+    "python-dotenv",
+    "langchain-google-genai>=4.6.0",
+    "google-genai>=3.10.0",
+    "langchain-openai>=1.8.10",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
